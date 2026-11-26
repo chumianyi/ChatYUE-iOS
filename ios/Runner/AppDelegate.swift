@@ -13,7 +13,9 @@ import UIKit
 
   func didInitializeImplicitFlutterEngine(_ engineBridge: FlutterImplicitEngineBridge) {
     GeneratedPluginRegistrant.register(with: engineBridge.pluginRegistry)
-    let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "ChatYUENative")
+    guard let registrar = engineBridge.pluginRegistry.registrar(forPlugin: "ChatYUENative") else {
+      return
+    }
     ChatYUENative.shared.register(messenger: registrar.messenger())
   }
 }
