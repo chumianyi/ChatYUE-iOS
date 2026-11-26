@@ -1,0 +1,19 @@
+name: chatyue_ios
+description: "ChatYUE 3.1 iOS 客户端：ChatYUE TCP、M3 / Miuix、iOS 26 液态玻璃。"
+publish_to: 'none'
+version: 3.1.0+6
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
