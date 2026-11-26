@@ -575,7 +575,7 @@ String formatSessionTime(int ms) {
   String two(int n) => n < 10 ? '0$n' : '$n';
   if (diff == 0) return '${two(t.hour)}:${two(t.minute)}';
   if (diff == 1) return '昨天';
-  if (diff < 7) return '${diff} 天前';
+  if (diff < 7) return '$diff 天前';
   return '${t.year == now.year ? '' : '${t.year}-'}${two(t.month)}-${two(t.day)}';
 }
 
